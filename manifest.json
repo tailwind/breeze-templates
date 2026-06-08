@@ -1,0 +1,386 @@
+{
+  "manifestVersion": 1,
+  "templates": [
+    {
+      "id": "classic-bottom-bar",
+      "schemaVersion": 1,
+      "name": "Classic",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "scrim",
+          "id": "bottom-scrim",
+          "rect": {
+            "x": 0,
+            "y": 0.6,
+            "w": 1,
+            "h": 0.4
+          },
+          "gradient": {
+            "from": "rgba(0,0,0,0)",
+            "to": "rgba(0,0,0,0.6)"
+          }
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.08,
+            "y": 0.74,
+            "w": 0.84,
+            "h": 0.18
+          },
+          "placeholder": "Your headline here",
+          "maxChars": 60,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onPhoto",
+            "sizePt": 64,
+            "align": "left",
+            "weight": "bold",
+            "lineHeight": 1.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "top-banner",
+      "schemaVersion": 1,
+      "name": "Top banner",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "block",
+          "id": "band",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 0.22
+          },
+          "colorToken": "brand.primary"
+        },
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0,
+            "y": 0.22,
+            "w": 1,
+            "h": 0.78
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.08,
+            "y": 0.04,
+            "w": 0.84,
+            "h": 0.14
+          },
+          "placeholder": "Your headline here",
+          "maxChars": 60,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onPrimary",
+            "sizePt": 48,
+            "align": "left",
+            "weight": "bold",
+            "lineHeight": 1.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "bottom-third-block",
+      "schemaVersion": 1,
+      "name": "Bottom block",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 0.66
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "block",
+          "id": "card",
+          "rect": {
+            "x": 0,
+            "y": 0.66,
+            "w": 1,
+            "h": 0.34
+          },
+          "colorToken": "brand.surface"
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.08,
+            "y": 0.72,
+            "w": 0.84,
+            "h": 0.22
+          },
+          "placeholder": "Your headline here",
+          "maxChars": 60,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onSurface",
+            "sizePt": 60,
+            "align": "left",
+            "weight": "bold",
+            "lineHeight": 1.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "center-card",
+      "schemaVersion": 1,
+      "name": "Center card",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "block",
+          "id": "card",
+          "rect": {
+            "x": 0.12,
+            "y": 0.34,
+            "w": 0.76,
+            "h": 0.32
+          },
+          "colorToken": "brand.surface",
+          "radius": 0.03
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.17,
+            "y": 0.4,
+            "w": 0.66,
+            "h": 0.2
+          },
+          "placeholder": "Your headline here",
+          "maxChars": 50,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onSurface",
+            "sizePt": 56,
+            "align": "center",
+            "weight": "bold",
+            "lineHeight": 1.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "full-overlay-quote",
+      "schemaVersion": 1,
+      "name": "Quote",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "scrim",
+          "id": "full-scrim",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "gradient": {
+            "from": "rgba(0,0,0,0)",
+            "to": "rgba(0,0,0,0.55)"
+          }
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.12,
+            "y": 0.4,
+            "w": 0.76,
+            "h": 0.24
+          },
+          "placeholder": "Your headline here",
+          "maxChars": 90,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onPhoto",
+            "sizePt": 72,
+            "align": "center",
+            "weight": "bold",
+            "lineHeight": 1.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "side-stripe",
+      "schemaVersion": 1,
+      "name": "Side stripe",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0.32,
+            "y": 0,
+            "w": 0.68,
+            "h": 1
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "block",
+          "id": "stripe",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0.32,
+            "h": 1
+          },
+          "colorToken": "brand.primary"
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.04,
+            "y": 0.12,
+            "w": 0.24,
+            "h": 0.5
+          },
+          "placeholder": "Your headline here",
+          "maxChars": 48,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onPrimary",
+            "sizePt": 44,
+            "align": "left",
+            "weight": "bold",
+            "lineHeight": 1.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "remote-demo",
+      "schemaVersion": 1,
+      "name": "Remote Demo",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "scrim",
+          "id": "bottom-scrim",
+          "rect": {
+            "x": 0,
+            "y": 0.6,
+            "w": 1,
+            "h": 0.4
+          },
+          "gradient": {
+            "from": "rgba(0,0,0,0)",
+            "to": "rgba(0,0,0,0.6)"
+          }
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.08,
+            "y": 0.74,
+            "w": 0.84,
+            "h": 0.18
+          },
+          "placeholder": "Hosted remote template",
+          "maxChars": 60,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onPhoto",
+            "sizePt": 64,
+            "align": "left",
+            "weight": "bold",
+            "lineHeight": 1.05
+          }
+        }
+      ]
+    }
+  ]
+}
