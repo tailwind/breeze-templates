@@ -327,9 +327,9 @@
       ]
     },
     {
-      "id": "remote-demo",
+      "id": "offset-corner",
       "schemaVersion": 1,
-      "name": "Remote Demo",
+      "name": "Offset corner",
       "frame": {
         "aspect": "2:3"
       },
@@ -348,12 +348,12 @@
         },
         {
           "type": "scrim",
-          "id": "bottom-scrim",
+          "id": "corner-scrim",
           "rect": {
             "x": 0,
-            "y": 0.6,
-            "w": 1,
-            "h": 0.4
+            "y": 0.7,
+            "w": 0.62,
+            "h": 0.3
           },
           "gradient": {
             "from": "rgba(0,0,0,0)",
@@ -364,17 +364,324 @@
           "type": "text",
           "id": "headline",
           "rect": {
-            "x": 0.08,
-            "y": 0.74,
-            "w": 0.84,
+            "x": 0.06,
+            "y": 0.76,
+            "w": 0.5,
             "h": 0.18
           },
-          "placeholder": "Hosted remote template",
+          "placeholder": "Your headline here",
+          "maxChars": 50,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onPhoto",
+            "sizePt": 52,
+            "align": "left",
+            "weight": "bold",
+            "lineHeight": 1.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "white-space-frame",
+      "schemaVersion": 1,
+      "name": "White space frame",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "block",
+          "id": "frame",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "colorToken": "brand.surface"
+        },
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0.08,
+            "y": 0.08,
+            "w": 0.84,
+            "h": 0.66
+          },
+          "fit": "cover",
+          "radius": 0.02
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.08,
+            "y": 0.78,
+            "w": 0.84,
+            "h": 0.16
+          },
+          "placeholder": "Your headline here",
+          "maxChars": 50,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onSurface",
+            "sizePt": 44,
+            "align": "center",
+            "weight": "bold",
+            "lineHeight": 1.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "neo-deco-accent",
+      "schemaVersion": 1,
+      "name": "Neo deco",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "scrim",
+          "id": "full-scrim",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "gradient": {
+            "from": "rgba(0,0,0,0)",
+            "to": "rgba(0,0,0,0.35)"
+          }
+        },
+        {
+          "type": "block",
+          "id": "rule-top",
+          "rect": {
+            "x": 0.2,
+            "y": 0.4,
+            "w": 0.6,
+            "h": 0.006
+          },
+          "colorToken": "brand.onPhoto"
+        },
+        {
+          "type": "block",
+          "id": "rule-bottom",
+          "rect": {
+            "x": 0.2,
+            "y": 0.6,
+            "w": 0.6,
+            "h": 0.006
+          },
+          "colorToken": "brand.onPhoto"
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.2,
+            "y": 0.43,
+            "w": 0.6,
+            "h": 0.16
+          },
+          "placeholder": "Your headline here",
+          "maxChars": 40,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onPhoto",
+            "sizePt": 46,
+            "align": "center",
+            "weight": "medium",
+            "lineHeight": 1.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "moody-overlay",
+      "schemaVersion": 1,
+      "name": "Moody overlay",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "scrim",
+          "id": "full-scrim",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "gradient": {
+            "from": "rgba(0,0,0,0.15)",
+            "to": "rgba(0,0,0,0.7)"
+          }
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.1,
+            "y": 0.34,
+            "w": 0.8,
+            "h": 0.32
+          },
+          "placeholder": "Your headline here",
           "maxChars": 60,
           "style": {
             "fontToken": "brand.headline",
             "colorToken": "brand.onPhoto",
-            "sizePt": 64,
+            "sizePt": 80,
+            "align": "center",
+            "weight": "bold",
+            "lineHeight": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "split-half",
+      "schemaVersion": 1,
+      "name": "Split half",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 0.5
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "block",
+          "id": "panel",
+          "rect": {
+            "x": 0,
+            "y": 0.5,
+            "w": 1,
+            "h": 0.5
+          },
+          "colorToken": "brand.primary"
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.1,
+            "y": 0.6,
+            "w": 0.8,
+            "h": 0.3
+          },
+          "placeholder": "Your headline here",
+          "maxChars": 60,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onPrimary",
+            "sizePt": 56,
+            "align": "left",
+            "weight": "bold",
+            "lineHeight": 1.05
+          }
+        }
+      ]
+    },
+    {
+      "id": "corner-tab",
+      "schemaVersion": 1,
+      "name": "Corner tab",
+      "frame": {
+        "aspect": "2:3"
+      },
+      "layers": [
+        {
+          "type": "image",
+          "id": "photo",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "fit": "cover",
+          "radius": 0
+        },
+        {
+          "type": "block",
+          "id": "tab",
+          "rect": {
+            "x": 0,
+            "y": 0.06,
+            "w": 0.46,
+            "h": 0.07
+          },
+          "colorToken": "brand.primary"
+        },
+        {
+          "type": "scrim",
+          "id": "bottom-scrim",
+          "rect": {
+            "x": 0,
+            "y": 0.66,
+            "w": 1,
+            "h": 0.34
+          },
+          "gradient": {
+            "from": "rgba(0,0,0,0)",
+            "to": "rgba(0,0,0,0.6)"
+          }
+        },
+        {
+          "type": "text",
+          "id": "headline",
+          "rect": {
+            "x": 0.06,
+            "y": 0.74,
+            "w": 0.84,
+            "h": 0.2
+          },
+          "placeholder": "Your headline here",
+          "maxChars": 60,
+          "style": {
+            "fontToken": "brand.headline",
+            "colorToken": "brand.onPhoto",
+            "sizePt": 56,
             "align": "left",
             "weight": "bold",
             "lineHeight": 1.05
